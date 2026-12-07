@@ -1,0 +1,13 @@
+backend/src/config/env.ts
+backend/src/config/database.ts
+
+backend/src/middlewares/errorHandler.ts
+backend/src/middlewares/notFound.ts
+
+backend/src/routes/health.routes.ts
+backend/src/routes/index.ts
+
+backend/src/shared/errors/AppError.ts
+
+backend/src/app.ts
+backend/src/server.ts

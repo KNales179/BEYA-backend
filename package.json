@@ -1,0 +1,47 @@
+{
+  "name": "backend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "BEYA API: accounts, invites, email links and workspace sync.",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "start:prod": "node dist/server.js",
+    "invites": "tsx src/scripts/create-invites.ts",
+    "test": "node --import tsx --test test/*.test.ts",
+    "dev:memory": "tsx src/scripts/dev-memory.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "dependencies": {
+    "argon2": "^0.44.0",
+    "cloudinary": "^2.10.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.6.0",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.7.4",
+    "multer": "^2.2.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/cookie-parser": "^1.4.10",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/multer": "^2.2.0",
+    "@types/node": "^26.1.1",
+    "eslint": "^10.7.0",
+    "mongodb-memory-server": "^10.4.3",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  }
+}
